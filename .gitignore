@@ -10,13 +10,8 @@ __pycache__/
 .claude/
 
 # 대용량 데이터 파일 (100MB 초과 → GitHub 업로드 불가)
-data/all_reviews_RPG.jsonl
-data/all_reviews_adventure.jsonl
-data/all_reviews_indie.jsonl
-data/all_reviews_popular.jsonl
-data/all_reviews_simulator.jsonl
-data/steam_reviews.csv
-data/steam_reviews.jsonl
+data/*.jsonl
+data/*.csv
 
 # 학습된 모델 가중치
 data/lstm_sentiment.pt
